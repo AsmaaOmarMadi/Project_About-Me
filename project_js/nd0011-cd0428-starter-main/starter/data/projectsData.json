@@ -1,0 +1,91 @@
+[
+  {
+    "project_id": "project_personal",
+    "project_name": "Personal Website",
+    "short_description": "Showcase your skills and projects.",
+    "long_description": "Build a website to highlight your programming abilities, experience, and portfolio.",
+    "card_image": "../starter/images/personal_site_card.webp",
+    "spotlight_image": "../starter/images/personal_site_spotlight.webp",
+    "url": "https://example.com/project1"
+  },
+  {
+    "project_id": "project_todo",
+    "project_name": "To-Do List App",
+    "short_description": "Organize your tasks efficiently.",
+    "long_description": "Create a task management app that lets users add tasks, set deadlines and stay productive.",
+    "card_image": "../starter/images/todo_card.webp",
+    "spotlight_image": "../starter/images/todo_spotlight.webp",
+    "url": "https://example.com/project2"
+  },
+  {
+    "project_id": "project_calculator",
+    "project_name": "Simple Calculator",
+    "short_description": "Build a basic calculator.",
+    "long_description": "Develop a calculator that performs basic arithmetic operations with a clean UI.",
+    "card_image": "../starter/images/calculator_card.webp",
+    "spotlight_image": "../starter/images/calculator_spotlight.webp",
+    "url": "https://example.com/project3"
+  },
+  {
+    "project_id": "project_store",
+    "project_name": "E-commerce Store",
+    "short_description": "Simple shop project.",
+    "long_description": "Build a mini e-commerce website to display products and simulate adding items to a cart.",
+    "card_image": "../starter/images/commerce_card.webp",
+    "spotlight_image": "../starter/images/commerce_spotlight.webp",
+    "url": "https://example.com/project4"
+  },
+  {
+    "project_id": "project_weather",
+    "project_name": "Weather App",
+    "short_description": "Get weather updates.",
+    "long_description": "Use a weather API to fetch real-time weather information for any city.",
+    "card_image": "../starter/images/weather_app_card.webp",
+    "spotlight_image": "../starter/images/weather_app_spotlight.webp",
+    "url": "https://example.com/project5"
+  },
+  {
+    "project_id": "project_blog",
+    "project_name": "Personal Blog",
+    "short_description": "Share your thoughts.",
+    "long_description": "Create a blog platform where users can publish posts and express their ideas.",
+    "card_image": "../starter/images/blog_card.webp",
+    "spotlight_image": "../starter/images/blog_spotlight.webp"
+  },
+  {
+    "project_id": "project_game",
+    "project_name": "Game Development",
+    "short_description": "Create your own games.",
+    "long_description": "Build a simple 2D game to learn the basics of game loops and rendering.",
+    "card_image": "../starter/images/game_dev_card.webp",
+    "spotlight_image": "../starter/images/game_dev_spotlight.webp",
+    "url": "https://example.com/project7"
+  },
+  {
+    "project_id": "project_social",
+    "project_name": "Social Media App",
+    "short_description": "Connect with others.",
+    "long_description": "Build a mini social network allowing users to create posts and follow others.",
+    "card_image": "../starter/images/social_media_card.webp",
+    "spotlight_image": "../starter/images/social_media_spotlight.webp",
+    "url": "https://example.com/project8"
+  },
+  {
+    "project_id": "project_music",
+    "project_name": "Music Player",
+    "short_description": "Music streaming app.",
+    "long_description": "Develop a music player that allows browsing tracks and creating playlists.",
+    "card_image": "../starter/images/music_app_card.webp",
+    "spotlight_image": "../starter/images/music_app_spotlight.webp",
+    "url": "https://example.com/project9"
+  },
+  {
+    "project_id": "project_fitness",
+    "project_name": "Fitness Tracker",
+    "short_description": "Track your workouts.",
+    "long_description": "Build an app that tracks exercises, calories, and weekly progress.",
+    "card_image": "../starter/images/fitness_card.webp",
+    "spotlight_image": "../starter/images/fitness_spotlight.webp",
+    "url": "https://example.com/project10"
+  }
+]
